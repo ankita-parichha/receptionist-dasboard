@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Receptionist Profile</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="sidebar">
+
+<div class="logo">
+<img src="logo.png" alt="Logo">
+<h2>Receptionist Panel</h2>
+</div>
+
+<ul class="menu">
+<li><a href="receptionist-dashboard.html">🏠 Dashboard</a></li>
+<li><a href="receptionist-profile.html" class="active">👤 My Profile</a></li>
+<li><a href="patient-registration.html">👥 Register Patient</a></li>
+<li><a href="appointment-booking.html">📅 Book Appointment</a></li>
+<li><a href="billing-support.html">💳 Billing Support</a></li>
+<li><a href="receptionist-dasboard.html">🚪 Logout</a></li>
+</ul>
+
+</div>
+
+<div class="main">
+
+<div class="navbar">
+<h1>👤 Receptionist Profile</h1>
+</div>
+
+<div class="profile-card">
+
+<h2>Personal Information</h2>
+
+<label>Full Name</label>
+<input type="text" id="name" value="Ankita Parichha" readonly>
+
+<label>Employee ID</label>
+<input type="text" id="empid" value="REC001" readonly>
+
+<label>Email</label>
+<input type="email" id="email" value="reception@healthsphere.com" readonly>
+
+<label>Phone</label>
+<input type="text" id="phone" value="+91 9876543210" readonly>
+
+<br><br>
+
+<button class="add-btn" onclick="editProfile()">
+✏️ Edit Profile
+</button>
+
+<button class="add-btn" id="saveBtn"
+onclick="saveProfile()"
+style="display:none;">
+💾 Save Profile
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+function editProfile(){
+document.getElementById("name").readOnly = false;
+document.getElementById("email").readOnly = false;
+document.getElementById("phone").readOnly = false;
+document.getElementById("saveBtn").style.display = "inline-block";
+}
+
+function saveProfile(){
+alert("✅ Profile Updated Successfully!");
+document.getElementById("name").readOnly = true;
+document.getElementById("email").readOnly = true;
+document.getElementById("phone").readOnly = true;
+document.getElementById("saveBtn").style.display = "none";
+}
+
+</script>
+
+</body>
+</html>

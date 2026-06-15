@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Appointment Booking</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="sidebar">
+
+<div class="logo">
+<img src="logo.png" alt="Logo">
+<h2>Receptionist Panel</h2>
+</div>
+
+<ul class="menu">
+<li><a href="receptionist-dashboard.html">🏠 Dashboard</a></li>
+<li><a href="receptionist-profile.html">👤 My Profile</a></li>
+<li><a href="patient-registration.html">👥 Register Patient</a></li>
+<li><a href="appointment-booking.html" class="active">📅 Book Appointment</a></li>
+<li><a href="billing-support.html">💳 Billing Support</a></li>
+<li><a href="receptionist-dasboard.html">🚪 Logout</a></li>
+</ul>
+
+</div>
+
+<div class="main">
+
+<div class="navbar">
+<h1>📅 Appointment Booking</h1>
+</div>
+
+<div class="container">
+
+<label>Patient Name</label>
+<input type="text" placeholder="Enter Patient Name">
+
+<label>Doctor Name</label>
+<input type="text" placeholder="Enter Doctor Name">
+
+<label>Appointment Date</label>
+<input type="date">
+
+<label>Appointment Time</label>
+<input type="time">
+
+<label>Department</label>
+<select>
+<option>Cardiology</option>
+<option>Neurology</option>
+<option>Orthopedics</option>
+<option>Dermatology</option>
+<option>General Medicine</option>
+</select>
+
+<label>Reason</label>
+<textarea rows="4" placeholder="Reason for Appointment"></textarea>
+
+<button onclick="bookAppointment()">
+📅 Book Appointment
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+function bookAppointment(){
+alert("✅ Appointment Booked Successfully!");
+}
+
+</script>
+
+</body>
+</html>
